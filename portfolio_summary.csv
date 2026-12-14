@@ -1,0 +1,4 @@
+Ticker,Company,Shares,Buy Price,Current Price,Invested,Current Value,Gain/Loss,Gain/Loss %
+AAPL,Apple Inc.,10,150.00,195.60,1500.00,1956.00,456.00,30.40
+AMD,Advanced Micro Devices,5,180.00,165.40,900.00,827.00,-73.00,-8.11
+TOTAL,,,,,2400.00,2783.00,383.00,15.96
